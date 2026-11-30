@@ -1,0 +1,84 @@
+{
+  "generated": {
+    "n_generated": 1024,
+    "validity_pct": 100.0,
+    "uniqueness_pct": 62.6,
+    "novelty_pct": 56.3,
+    "new_formula_pct": 50.3
+  },
+  "metallic": {
+    "n": 934,
+    "novel_pair": 547,
+    "novel_pair_pct": 58.6,
+    "new_formula": 462,
+    "unique_pairs": 584,
+    "unique_pairs_novel": 438
+  },
+  "sub_cu": {
+    "n": 75,
+    "novel_pair": 50,
+    "novel_pair_pct": 66.7,
+    "new_formula": 49,
+    "unique_pairs": 27,
+    "unique_pairs_novel": 21
+  },
+  "sub_ru": {
+    "n": 11,
+    "novel_pair": 2,
+    "novel_pair_pct": 18.2,
+    "new_formula": 2,
+    "unique_pairs": 4,
+    "unique_pairs_novel": 2
+  },
+  "pareto": {
+    "PdB2": [],
+    "OsC": [
+      [
+        194,
+        true,
+        true
+      ]
+    ],
+    "ReIr2": [
+      [
+        71,
+        false,
+        false
+      ]
+    ],
+    "Re11Ir5": [
+      [
+        25,
+        false,
+        false
+      ]
+    ]
+  },
+  "sub_cu_in_train_pairs": [
+    [
+      "IrN",
+      194
+    ],
+    [
+      "MoN",
+      194
+    ],
+    [
+      "OsC",
+      194
+    ],
+    [
+      "ReN2",
+      127
+    ],
+    [
+      "RhN",
+      194
+    ],
+    [
+      "VS",
+      194
+    ]
+  ],
+  "reference_pairs": 5093
+}

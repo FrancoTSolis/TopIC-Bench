@@ -1,0 +1,10 @@
+{
+  "generated": {
+    "n_generated": 1024,
+    "validity_pct": 99.0,
+    "uniqueness_pct": 99.5,
+    "novelty_pct": 94.6,
+    "new_formula_pct": 86.6
+  },
+  "reference_pairs": 5093
+}

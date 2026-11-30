@@ -1,0 +1,34 @@
+{
+  "method": "M1",
+  "source": null,
+  "n_entries": 1024,
+  "n_relaxed": 1024,
+  "n_invalid_min_distance": 0,
+  "n_timed_out": 0,
+  "all": {
+    "n": 1024,
+    "tsm_fraction_estimate": 0.7541258964034335,
+    "known_match_fraction": 0.04296875,
+    "known_tsm_fraction": 0.0126953125,
+    "classifier_mean_unmatched": 0.7747193039970569
+  },
+  "metallic": {
+    "n": 695,
+    "tsm_fraction_estimate": 0.7645824774200416,
+    "known_match_fraction": 0.031654676258992806,
+    "known_tsm_fraction": 0.010071942446043165,
+    "classifier_mean_unmatched": 0.7791750695496715
+  },
+  "sub_cu": {
+    "n": 8,
+    "tsm_fraction_estimate": 0.7744218657881621,
+    "known_match_fraction": 0.0,
+    "known_tsm_fraction": 0.0,
+    "classifier_mean_unmatched": 0.7744218657881621
+  },
+  "classifier_cv": {
+    "roc_auc": 0.9695992395385363,
+    "average_precision": 0.9091712537244071
+  },
+  "classifier_cv_intermetallic_auc": 0.9102794910202814
+}

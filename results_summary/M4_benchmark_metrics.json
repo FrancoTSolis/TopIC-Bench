@@ -1,0 +1,74 @@
+{
+  "method": "M4",
+  "structural": {
+    "n_generated": 1024,
+    "n_geom_valid": 1024,
+    "geom_validity_pct": 100.0,
+    "uniqueness_pct": 62.6,
+    "novelty_pct": 56.3
+  },
+  "relaxation_and_dft": {
+    "n_requested": 1024,
+    "n_relaxed": 1024,
+    "relaxation_survival_pct": 100.0,
+    "n_with_both_dft": 957,
+    "dft_success_over_generated_pct": 93.5,
+    "dft_success_over_relaxed_pct": 93.5,
+    "n_valid_metallic": 933
+  },
+  "conditioning_fidelity": {
+    "ecoh_target_eV_per_atom": -6.0,
+    "rho0_lambda_target_Ohm_m2": 5e-16,
+    "mae_ecoh_eV_per_atom": 1.4103659351157103,
+    "mae_log10_rho0_lambda": 0.5204816849092675,
+    "joint_target_hit_rate_pct": 4.29
+  },
+  "multi_objective": {
+    "median_rho0_lambda_Ohm_m2": 1.286949e-15,
+    "below_cu_pct": 8.0,
+    "below_ru_pct": 1.2,
+    "n_below_cu": 75,
+    "n_below_ru": 11,
+    "hypervolume_ref": {
+      "e_coh": 0.0,
+      "rho0_lambda": 2e-15
+    },
+    "pareto_hypervolume": 1.720469108255599e-14,
+    "n_pareto_optimal": 4,
+    "pareto_front": [
+      {
+        "reduced_formula": "B2Pd",
+        "sg_number": 191,
+        "e_coh": -5.487182626121921,
+        "rho0_lambda": 4.375089e-16
+      },
+      {
+        "reduced_formula": "OsC",
+        "sg_number": 194,
+        "e_coh": -8.824772730583618,
+        "rho0_lambda": 4.862441e-16
+      },
+      {
+        "reduced_formula": "ReIr2",
+        "sg_number": 71,
+        "e_coh": -9.87182048582205,
+        "rho0_lambda": 5.368566e-16
+      },
+      {
+        "reduced_formula": "Re11Ir5",
+        "sg_number": 25,
+        "e_coh": -11.321592306993807,
+        "rho0_lambda": 5.882466e-16
+      }
+    ]
+  },
+  "topological": {
+    "tsm_fraction_pct": 57.9,
+    "known_tsm_pct": 39.8
+  },
+  "stability_mp_alexandria": {
+    "stable_pct": 51.6,
+    "new_pct": 46.4,
+    "sun_pct": 12.8
+  }
+}

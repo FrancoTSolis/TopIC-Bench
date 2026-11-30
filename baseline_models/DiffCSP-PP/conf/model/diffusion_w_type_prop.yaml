@@ -1,0 +1,23 @@
+# TopoConnect addition: property-conditioned, space-group-constrained ab initio
+# generation (two-FOM conditioning + composable classifier-free guidance).
+_target_: diffcsp.pl_modules.diffusion_w_type_prop.CSPDiffusionProp
+time_dim: 256
+latent_dim: 0
+cost_coord: 1.
+cost_lattice: 1.
+cost_type: 20.
+max_neighbors: 20
+radius: 7.
+timesteps: 1000
+
+# TopoConnect conditioning
+cond_dropout: 0.2          # independent per-field dropout
+prop_stats:                # (mean, std) over stage-3 train within the physical
+                           # window (n=3,516 after backfill; recomputed 2026-07-28)
+  e_coh: [-5.7616, 2.0453]
+  log_rho0_lambda: [-14.3358, 0.8218]
+
+defaults:
+  - decoder: cspnet
+  - beta_scheduler: cosine
+  - sigma_scheduler: wrapped

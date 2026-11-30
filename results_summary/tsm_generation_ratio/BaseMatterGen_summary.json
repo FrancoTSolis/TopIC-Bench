@@ -1,0 +1,26 @@
+{
+  "method": "BaseMatterGen",
+  "source": "outputs/baseline_samples/evaluation",
+  "n_entries": 128,
+  "n_relaxed": 128,
+  "n_invalid_min_distance": 0,
+  "n_timed_out": 0,
+  "all": {
+    "n": 128,
+    "tsm_fraction_estimate": 0.2095589474817786,
+    "known_match_fraction": 0.0078125,
+    "known_tsm_fraction": 0.0078125,
+    "classifier_mean_unmatched": 0.20333500218635955
+  },
+  "metallic": {
+    "n": 0
+  },
+  "sub_cu": {
+    "n": 0
+  },
+  "classifier_cv": {
+    "roc_auc": 0.9695992395385363,
+    "average_precision": 0.9091712537244071
+  },
+  "classifier_cv_intermetallic_auc": 0.9102794910202814
+}
