@@ -24,6 +24,9 @@ Full crystal structure archives, per-structure DFT outputs, and trained model ch
 
 ```text
 TopIC-Bench/
+├── data/                          # Complete TopIC-Bench v1 dataset (7,263 CIFs + labels) & M4 sweep
+│   ├── topic_bench_v1.csv.gz
+│   └── generated_m4_composable_sweep.json.gz
 ├── splits/                        # Frozen v1 unique-structure splits & 5,093-pair novelty reference
 │   ├── train.txt / val.txt / test.txt
 │   ├── modelled_train.txt / modelled_val.txt
